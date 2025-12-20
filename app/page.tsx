@@ -3,6 +3,7 @@ import { PainPoints } from "@/components/sections/PainPoints"
 import { Solution } from "@/components/sections/Solution"
 import { HowItWorks } from "@/components/sections/HowItWorks"
 import { ServicesOverview } from "@/components/sections/ServicesOverview"
+import { ROICalculator } from "@/components/sections/ROICalculator"
 
 export default function Home() {
   return (
@@ -12,6 +13,7 @@ export default function Home() {
       <Solution />
       <HowItWorks />
       <ServicesOverview />
+      <ROICalculator />
 
       {/* Placeholder für nächste Sections */}
       <section className="py-20">
@@ -20,7 +22,7 @@ export default function Home() {
             Nächste Phase
           </p>
           <h2 className="mt-4 text-3xl font-bold tracking-tight text-foreground">
-            ROI Calculator & Pricing kommen hier
+            Pricing Preview & Trust Sections kommen hier
           </h2>
         </div>
       </section>
